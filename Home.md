@@ -32,3 +32,13 @@ extension String {
     }
 }
 ```
+
+## GeometryReader
+
+```swift
+GemetryReader { geometry in
+    ScrollView {
+        // Contents
+    }
+}
+```
