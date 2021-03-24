@@ -62,3 +62,38 @@ Color(UIColor(red: 0.458, green: 0.603, blue:0.894, alpha: 1.000)
 alphaの値は省略すれば自動的に1.0が適用されるので、不透明にしたい場合は省略してしまっても問題ない
 
 個人的にこの色合いはとても好きなのでいろいろなところで利用していきたい
+
+## 電卓っぽいボタン
+
+```swift
+import SwiftUI
+
+struct ContentView: View {
+    var body: some View {
+        LazyVGrid(columns: Array(repeating: .init(.flexible(minimum: 60, maximum: 80), spacing: 0), count: 3), alignment: .center, spacing: 10, pinnedViews: []) {
+            ForEach(Range(0...11)) { number in
+                Button(action: {}, label: {
+                    switch number {
+                    case 0...8:
+                        Text("\(1 + number)")
+                            .frame(width: 60, height: 60, alignment: .center)
+                    case 10:
+                        Text("0")
+                            .frame(width: 60, height: 60, alignment: .center)
+                    case 9:
+                        Image(systemName: "minus")
+                            .frame(width: 60, height: 60, alignment: .center)
+                    case 11:
+                        Image(systemName: "chevron.backward")
+                            .frame(width: 60, height: 60, alignment: .center)
+                    default:
+                        EmptyView()
+                    }
+                })
+                .buttonStyle(CircleButtonStyle())
+            }
+        }
+    }
+```
+
+![](https://pbs.twimg.com/media/ExNNGloVoAMfUrQ?format=jpg)
