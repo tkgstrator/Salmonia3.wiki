@@ -55,4 +55,4 @@ struct GoobleMobileAdsView: View {
 }
 ```
 
-DebugビルドとReleaseビルドでUnitIDを切り替えておかないとAdmobの利用規約違反でBANされる可能性がある。
+DebugビルドとReleaseビルドでUnitIDを切り替えておかないとAdmobの利用規約違反でBANされる可能性がある
