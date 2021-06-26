@@ -18,6 +18,16 @@ client_id=71b963c1b7b6d119&session_token_code=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJod
 
 JSON ではなく Form-Data で Body を送信します。
 
+### エラー
+
+```json
+// 400
+{
+    "error_description": "The provided session_token_code is expired",
+    "error": "invalid_request"
+}
+```
+
 ### レスポンス
 
 ```json
@@ -229,5 +239,16 @@ Bearer には Splatoon Token を指定する必要があります。
     "accessToken": "eyJ0eXAiOiJKV1QiLCJqa3UiOiJodHRwczovL2FwaS1scDEuem5jLnNydi5uaW50ZW5kby5uZXQvdjEvV2ViU2VydmljZS9DZXJ0aWZpY2F0ZS9MaXN0IiwiYWxnIjoiUlMyNTYiLCJraWQiOiJFT3FCRV83dUxpVEFaUFJCc0hfYXpqazJ2bU0ifQ.eyJ0eXAiOiJpZF90b2tlbiIsImlhdCI6MTYxOTQ3ODU5OCwiZXhwIjoxNjE5NDg1Nzk4LCJhdWQiOiI1dm8yaTJrbXp4NnBzMWwxdmpzamduanM5OXltemN3MCIsImlzcyI6ImFwaS1scDEuem5jLnNydi5uaW50ZW5kby5uZXQiLCJtZW1iZXJzaGlwIjp7ImFjdGl2ZSI6dHJ1ZX0sImxpbmtzIjp7Im5ldHdvcmtTZXJ2aWNlQWNjb3VudCI6eyJpZCI6IjNmODljMzc5MWM0M2VhNTcifX0sInN1YiI6NDczNzM2MDgzMTM4MTUwNCwianRpIjoiMzEyYjAzYWEtYzliNy00YzBmLTg3YzktNzhhNTU3NzAwMmI4In0.U-EIVuza_6L6e7hZDyzvgdYrMnl5fr5DF0iDdVPCk9-MMibE2RtLYomTiCqVSPSMVV8lJqdxviZiOrilJEPn-kWr1Nk9ThAlh-pFngzwxKu8AJxkiTnYnuTOOV8GWrV3ceU6s3eGW-SNQiZPvkb-MXTc4RQln1wxtdL2nkQ6Pgp8Azar33FR-vjI7Zrbht6oGBc7t5eG7YXXaw02DAbsVwt7pb3etkfJUkZ37-_RZz1TLliUVfrocor3TuA9mV141P3r0Wk-pEiaTErJSH14jKyiTdE3iwYFgERNXLn9mgFHDjstv-TtkaoIYXbFLXx6j6iIbLrZGDDyrne9gA4m9g"
   },
   "correlationId": "00e40134-b137d243"
+}
+```
+
+### エラー
+
+```json
+// 200
+{
+    "status": 9400,
+    "correlationId": "02094d49-a2f6b0f1",
+    "errorMessage": "Bad request."
 }
 ```
