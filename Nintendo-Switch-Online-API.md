@@ -252,3 +252,16 @@ Bearer には Splatoon Token を指定する必要があります。
     "errorMessage": "Bad request."
 }
 ```
+
+## API
+
+```json
+// 403
+{
+    "message": "api_error_authentication_error",
+    "code": "AUTHENTICATION_ERROR"
+}
+
+// 403
+Forbidden
+```
