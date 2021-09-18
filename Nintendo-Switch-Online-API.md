@@ -305,6 +305,30 @@ Bearer には Splatoon Token を指定する必要があります。
     "correlationId": "02094d49-a2f6b0f1",
     "errorMessage": "Bad request."
 }
+
+// 200
+// Splatoon Tokenが有効期限切れ
+{
+    "status": 9404,
+    "errorMessage": "Token expired.",
+    "correlationId": "0f217900-92b9041b"
+}
+
+// 200
+// Beaer Tokenがセットされていない
+{
+    "correlationId": "b7b6ca68-a4f79aaf",
+    "status": 9406,
+    "errorMessage": "Unauthorized."
+}
+
+// 200
+// X-ProductVersionが低い
+{
+    "correlationId": "b0f908ec-8363cb18",
+    "errorMessage": "Upgrade required.",
+    "status": 9427
+}
 ```
 
 ## API
