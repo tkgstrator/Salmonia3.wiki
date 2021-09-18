@@ -315,7 +315,7 @@ Bearer には Splatoon Token を指定する必要があります。
 }
 
 // 200
-// Beaer Tokenがセットされていない
+// Bearer Tokenがセットされていない
 {
     "correlationId": "b7b6ca68-a4f79aaf",
     "status": 9406,
