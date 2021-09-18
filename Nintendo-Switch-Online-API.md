@@ -198,6 +198,19 @@ Splatoon 用の Session Token を発行します。パラメータに f が必�
 }
 ```
 
+### エラー
+
+```json
+// 200
+// naIdTokenが有効期限切れ
+// ステータスコードは200なのに実質中身が400エラーなので注意
+{
+    "errorMessage": "Bad request.",
+    "status": 9400,
+    "correlationId": "56913522-00755d2d"
+}
+```
+
 ### レスポンス
 
 ```json
