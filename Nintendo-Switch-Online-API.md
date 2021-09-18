@@ -59,6 +59,31 @@ Nintendo Switch Online のサービスに接続するための Access Token を�
 
 `client_id`, `grant_type`の値は固定値です。
 
+### エラー
+
+```json
+// 400
+// セッショントークンが誤っている場合
+{
+    "error_description": "The provided grant is invalid",
+    "error": "invalid_grant"
+}
+
+// 400
+// クライアントIDが誤っている場合
+{
+    "error": "invalid_client",
+    "error_description": "Client authentication failed"
+}
+
+// 400
+// フォーマットが正しくない場合
+{
+    "error_description": "The request does not satisfy the schema",
+    "error": "invalid_request"
+}
+```
+
 ### レスポンス
 
 ```json
