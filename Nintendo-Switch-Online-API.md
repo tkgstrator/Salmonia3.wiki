@@ -202,12 +202,28 @@ Splatoon 用の Session Token を発行します。パラメータに f が必�
 
 ```json
 // 200
-// naIdTokenが有効期限切れ
+// Headerのフォーマットが正しくない
 // ステータスコードは200なのに実質中身が400エラーなので注意
 {
     "errorMessage": "Bad request.",
     "status": 9400,
     "correlationId": "56913522-00755d2d"
+}
+
+// 200
+// X-ProductVersionが低い
+{
+    "correlationId": "b0f908ec-8363cb18",
+    "errorMessage": "Upgrade required.",
+    "status": 9427
+}
+
+// 200
+// naIdTokenの有効期限切れ
+{
+    "status": 9403,
+    "errorMessage": "Invalid token.",
+    "correlationId": "33f960d7-324c66c2"
 }
 ```
 
