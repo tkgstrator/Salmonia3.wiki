@@ -8,7 +8,7 @@ Access Token 取得のための Session Token を取得します。
 | :--------: | :-----------------------------------------------------------: |
 |   Method   |                             POST                              |
 |    URL     | https://accounts.nintendo.com/connect/1.0.0/api/session_token |
-| User-Agent |               OnlineLounge/1.11.1 NASDKAPI iOS                |
+| User-Agent |               OnlineLounge/1.13.2 NASDKAPI iOS                |
 
 ```
 client_id=71b963c1b7b6d119&session_token_code=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FjY291bnRzLm5pbnRlbmRvLmNvbSIsInN0YzpzY3AiOlswLDgsOSwxNywyM10sImp0aSI6IjM1NzQ1MTg5MTkxIiwic3RjOmMiOiJ0ejdaMGhfM2RLMTBYLTc5SlREWUUyaG5seGU1dWhYd0tsUldoQUdBb1ZZIiwic3RjOm0iOiJTMjU2Iiwic3ViIjoiNWFlOGY3YTc4YjBjY2E0ZCIsInR5cCI6InNlc3Npb25fdG9rZW5fY29kZSIsImV4cCI6MTYxOTQ3OTE0OSwiYXVkIjoiNzFiOTYzYzFiN2I2ZDExOSIsImlhdCI6MTYxOTQ3ODU0OX0.XSFscPYMGbcaLLJxBA-fIO0zzt1bWs4X39oZGOs4jrI&session_token_code_verifier=RwKTiEojlJbQInnPCHBitkNHehgICjFsstWUvOkGQibeuukvXx
@@ -23,8 +23,8 @@ JSON ではなく Form-Data で Body を送信します。
 ```json
 // 400
 {
-    "error_description": "The provided session_token_code is expired",
-    "error": "invalid_request"
+  "error_description": "The provided session_token_code is expired",
+  "error": "invalid_request"
 }
 ```
 
@@ -47,7 +47,7 @@ Nintendo Switch Online のサービスに接続するための Access Token を�
 | :--------: | :---------------------------------------------------: |
 |   Method   |                         POST                          |
 |    URL     | https://accounts.nintendo.com/connect/1.0.0/api/token |
-| User-Agent |           OnlineLounge/1.11.1 NASDKAPI iOS            |
+| User-Agent |           OnlineLounge/1.13.2 NASDKAPI iOS            |
 
 ```json
 {
@@ -110,7 +110,7 @@ Splatoon Token 取得時に生年月日などを渡す必要があるため取�
 | :-----------: | :----------------------------------------------: |
 |    Method     |                       GET                        |
 |      URL      | https://api.accounts.nintendo.com/2.0.0/users/me |
-|  User-Agent   |         OnlineLounge/1.11.1 NASDKAPI iOS         |
+|  User-Agent   |         OnlineLounge/1.13.2 NASDKAPI iOS         |
 | Authorization |                      Bearer                      |
 
 GET リクエストなのでパラメータは存在しません。
@@ -180,7 +180,7 @@ Splatoon 用の Session Token を発行します。パラメータに f が必�
 | :--------------: | :---------------------------------------------------: |
 |      Method      |                         POST                          |
 |       URL        | https://api-lp1.znc.srv.nintendo.net/v1/Account/Login |
-| X-ProductVersion |                        1.11.1                         |
+| X-ProductVersion |                        1.13.2                         |
 |    X-Platform    |                          iOS                          |
 |  Authorization   |                        Bearer                         |
 
@@ -267,7 +267,7 @@ Bearer には Splatoon Token を指定する必要があります。
 | :--------------: | :-------------------------------------------------------------: |
 |      Method      |                              POST                               |
 |       URL        | https://api-lp1.znc.srv.nintendo.net/v2/Game/GetWebServiceToken |
-| X-ProductVersion |                             1.11.1                              |
+| X-ProductVersion |                             1.13.2                              |
 |    X-Platform    |                               iOS                               |
 |  Authorization   |                             Bearer                              |
 
