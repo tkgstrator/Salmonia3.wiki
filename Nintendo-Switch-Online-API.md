@@ -398,3 +398,12 @@ Bearer には Splatoon Token を指定する必要があります。
 // 403
 Forbidden
 ```
+
+### フレンドリスト
+
+| パラメータ |                              値                               |
+| :--------: | :-----------------------------------------------------------: |
+|   Method   |                             POST                              |
+|    URL     | https://api-lp1.znc.srv.nintendo.net/v3/Friend/List |
+
+必要なのは`Authorization Bearer`のみ。SplatoonTokenで見る感じなので有効期限は多分一時間。
