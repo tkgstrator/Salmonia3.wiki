@@ -177,7 +177,7 @@ Splatoon 用の Session Token を発行します。パラメータに f が必�
 |    パラメータ    |                          値                           |
 | :--------------: | :---------------------------------------------------: |
 |      Method      |                         POST                          |
-|       URL        | https://api-lp1.znc.srv.nintendo.net/v1/Account/Login |
+|       URL        | https://api-lp1.znc.srv.nintendo.net/v3/Account/Login |
 | X-ProductVersion |                        2.0.0                         |
 |    X-Platform    |                          iOS                          |
 |  Authorization   |                        Bearer                         |
