@@ -8,7 +8,7 @@ Access Token 取得のための Session Token を取得します。
 | :--------: | :-----------------------------------------------------------: |
 |   Method   |                             POST                              |
 |    URL     | https://accounts.nintendo.com/connect/1.0.0/api/session_token |
-| User-Agent |               OnlineLounge/1.13.2 NASDKAPI iOS                |
+| User-Agent |               OnlineLounge/2.0.0 NASDKAPI iOS                |
 
 ```
 client_id=71b963c1b7b6d119&session_token_code=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FjY291bnRzLm5pbnRlbmRvLmNvbSIsInN0YzpzY3AiOlswLDgsOSwxNywyM10sImp0aSI6IjM1NzQ1MTg5MTkxIiwic3RjOmMiOiJ0ejdaMGhfM2RLMTBYLTc5SlREWUUyaG5seGU1dWhYd0tsUldoQUdBb1ZZIiwic3RjOm0iOiJTMjU2Iiwic3ViIjoiNWFlOGY3YTc4YjBjY2E0ZCIsInR5cCI6InNlc3Npb25fdG9rZW5fY29kZSIsImV4cCI6MTYxOTQ3OTE0OSwiYXVkIjoiNzFiOTYzYzFiN2I2ZDExOSIsImlhdCI6MTYxOTQ3ODU0OX0.XSFscPYMGbcaLLJxBA-fIO0zzt1bWs4X39oZGOs4jrI&session_token_code_verifier=RwKTiEojlJbQInnPCHBitkNHehgICjFsstWUvOkGQibeuukvXx
@@ -47,7 +47,7 @@ Nintendo Switch Online のサービスに接続するための Access Token を�
 | :--------: | :---------------------------------------------------: |
 |   Method   |                         POST                          |
 |    URL     | https://accounts.nintendo.com/connect/1.0.0/api/token |
-| User-Agent |           OnlineLounge/1.13.2 NASDKAPI iOS            |
+| User-Agent |           OnlineLounge/2.0.0 NASDKAPI iOS            |
 
 ```json
 {
@@ -96,8 +96,6 @@ Nintendo Switch Online のサービスに接続するための Access Token を�
 }
 ```
 
-`id_token`の値は 1.10.0 現在死にステータスのためどこでも使われていません。
-
 ## User Info
 
 Access Token からユーザ情報を取得する API です。
@@ -110,7 +108,7 @@ Splatoon Token 取得時に生年月日などを渡す必要があるため取�
 | :-----------: | :----------------------------------------------: |
 |    Method     |                       GET                        |
 |      URL      | https://api.accounts.nintendo.com/2.0.0/users/me |
-|  User-Agent   |         OnlineLounge/1.13.2 NASDKAPI iOS         |
+|  User-Agent   |         OnlineLounge/2.0.0 NASDKAPI iOS         |
 | Authorization |                      Bearer                      |
 
 GET リクエストなのでパラメータは存在しません。
@@ -180,23 +178,24 @@ Splatoon 用の Session Token を発行します。パラメータに f が必�
 | :--------------: | :---------------------------------------------------: |
 |      Method      |                         POST                          |
 |       URL        | https://api-lp1.znc.srv.nintendo.net/v1/Account/Login |
-| X-ProductVersion |                        1.13.2                         |
+| X-ProductVersion |                        2.0.0                         |
 |    X-Platform    |                          iOS                          |
 |  Authorization   |                        Bearer                         |
 
 ```json
 {
   "parameter": {
-    "naIdToken": "eyJqa3UiOiJodHRwczovL2FjY291bnRzLm5pbnRlbmRvLmNvbS8xLjAuMC9jZXJ0aWZpY2F0ZXMiLCJraWQiOiI1ZTkwMDRlOC1mMDNiLTRjZTEtYmU2Zi1jNzdlZTM4YTA4MjEiLCJhbGciOiJSUzI1NiJ9.eyJleHAiOjE2MTk0Nzk0NTYsImNvdW50cnkiOiJKUCIsInR5cCI6ImlkX3Rva2VuIiwiYXRfaGFzaCI6InVHUzZvQkJRQUJEN2hWMHJOdnpiS2ciLCJpYXQiOjE2MTk0Nzg1NTYsImlzcyI6Imh0dHBzOi8vYWNjb3VudHMubmludGVuZG8uY29tIiwic3ViIjoiNWFlOGY3YTc4YjBjY2E0ZCIsImF1ZCI6IjcxYjk2M2MxYjdiNmQxMTkiLCJqdGkiOiI0NmJjZmRiMy00MmUyLTRmM2UtYjhlYy1jY2YyYzNmNWZjNGYifQ.qy0QMaQ_QsCajYZkkuHlfRtWETFSUtxKfddtAsRT2EBTGpBxNV2p3VsKtWnNHduH5ZvFKa978sqBmTqjSzfPDJEF2T4JciuXvlQL73zlSPN2GxmI65K030nyvGYebd_d7XRBEEtTKGTWuhHmkk_nglToBlKWr0QG23dWGTA2phJUUU2BKiB44Gdbcq4Fopdtu9wqhtxN2lWc_OtpdHaVlmuQfOXqNHI5ohHFp4wzjrsIUOzUTVtq3Br52c1umWoFxOxnlIHdiNz1bNGWbtY9YfJHdEe1PECyj_oB8cQgkz4DDLHHVFGYz5shtGLZ1JlewVERMQw4JzBD1SiNx1FVWw",
-    "naCountry": "JP",
-    "naBirthday": "1996-09-01",
-    "language": "en-GB",
-    "requestId": "931570c6-dc94-4110-85d0-9f76f91984a1",
-    "timestamp": 1619478557344,
-    "f": "988df33f859e1b43981f72cc9cfb0d265236675ef8402fe9b7633eb1f63c73da5894ad48c8bc2f29"
-  }
+    "id": 5741031244955648,
+    "f": "9e4e5b2e13f46e399adb5f390fd95b2b78de7e3d7e886633f8d16c479382d5e5d44caca68bc19351fe1d0b69c7",
+    "requestId": "96A80E43-CC15-4724-9196-31708BC56D1D",
+    "timestamp": 1648687145,
+    "registrationToken": "fK0khI0DhU8KmMKxX6oixI:APA91bEcKhiHi4acYjs495cIih46knhphM1SEUJo7eBu4cCPXfBSK82XnpnDkCrowl9DWN8v7hqwN2eDnFaclhnOyUKE7N1YXtwtps4ES7oQPMQmFqb86NK_V0hblS2ojYoDpSOa7mOD"
+  },
+  "requestId": "25390584-A6B6-4E4E-8AD8-9C10ABFAB440"
 }
 ```
+
+2.0.0から何故か`requestId`が二つ必要になりました。ちなみに指定してもレスポンスの`correlationId`が変わるだけで必須ではないみたい。
 
 ### エラー
 
@@ -229,6 +228,8 @@ Splatoon 用の Session Token を発行します。パラメータに f が必�
 
 ### レスポンス
 
+旧フォーマット
+
 ```json
 {
   "result": {
@@ -255,6 +256,57 @@ Splatoon 用の Session Token を発行します。パラメータに f が必�
 }
 ```
 
+新フォーマット
+
+```json
+{
+  "status": 0,
+  "result": {
+    "user": {
+      "id": 6445457169973248,
+      "nsaId": "91d160aa84e88da6",
+      "imageUri": "https://cdn-image-e0d67c509fb203858ebcb2fe3f88c2aa.baas.nintendo.com/1/430d0e57d74d2366",
+      "name": "めがねっこをあがめよ",
+      "supportId": "1050-7285-6911-2261-7766-2",
+      "isChildRestricted": false,
+      "etag": "\"b956035ff2461637\"",
+      "links": {
+        "nintendoAccount": {
+          "membership": {
+            "active": true
+          }
+        },
+        "friendCode": {
+          "regenerable": true,
+          "regenerableAt": 1513589500,
+          "id": "1384-4712-4713"
+        }
+      },
+      "permissions": {
+        "presence": "FRIENDS"
+      },
+      "presence": {
+        "state": "OFFLINE",
+        "updatedAt": 1648654440,
+        "logoutAt": 1648654440,
+        "game": {}
+      }
+    },
+    "webApiServerCredential": {
+      "accessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc0NoaWxkUmVzdHJpY3RlZCI6ZmFsc2UsIm1lbWJlcnNoaXAiOnsiYWN0aXZlIjp0cnVlfSwiYXVkIjoiZjQxN2UxdGlianFkOTFjaDk5dTQ5aXd6NXNuOWNoeTMiLCJleHAiOjE2NDg2OTYwNzQsImlhdCI6MTY0ODY4ODg3NCwiaXNzIjoiYXBpLWxwMS56bmMuc3J2Lm5pbnRlbmRvLm5ldCIsInN1YiI6NjQ0NTQ1NzE2OTk3MzI0OCwidHlwIjoiaWRfdG9rZW4ifQ.UjXgsX4lPi5_3lYCrQh475UkSho2FbsESEsJRw19X_Q",
+      "expiresIn": 7200
+    },
+    "firebaseCredential": {
+      "accessToken": "",
+      "expiresIn": 3600
+    }
+  },
+  "correlationId": "E6293799-06DC-4B73-BF7B-3EEBD7F14511-0ec95b4f"
+}
+```
+
+かなりデータが変更されて、ログイン情報やフレンドコードなどが見れるようになりました。
+
 ## Splatoon Access Token
 
 Splatoon 用の Access Token を発行します。パラメータに f が必要なため s2s API と flapg API を使って f の値を計算する必要があります。
@@ -267,21 +319,24 @@ Bearer には Splatoon Token を指定する必要があります。
 | :--------------: | :-------------------------------------------------------------: |
 |      Method      |                              POST                               |
 |       URL        | https://api-lp1.znc.srv.nintendo.net/v2/Game/GetWebServiceToken |
-| X-ProductVersion |                             1.13.2                              |
+| X-ProductVersion |                             2.0.0                              |
 |    X-Platform    |                               iOS                               |
 |  Authorization   |                             Bearer                              |
 
 ```json
 {
   "parameter": {
+    "registrationToken": "fK0khI0DhU8KmMKxX6oixI:APA91bEcKhiHi4acYjs495cIih46knhphM1SEUJo7eBu4cCPXfBSK82XnpnDkCrowl9DWN8v7hqwN2eDnFaclhnOyUKE7N1YXtwtps4ES7oQPMQmFqb86NK_V0hblS2ojYoDpSOa7mOD",
+    "requestId": "70ADAB23-9FEE-4C16-8B2D-85EE2F690502",
+    "timestamp": 1648689090,
     "id": 5741031244955648,
-    "registrationToken": "dd_wZbi4tFE:APA91bHnZVq2oP1KULwaeiBVnMjjbbohkwvbs12KpVHZEQKGoA0IroonA90HedfESD3YPntWakLsL-s6Zs6fDQTzQEO7ERQ9hH_pOAA-1q5wEHjysEribushAVv6_qpTwMyqgJ5sgcpQ",
-    "requestId": "051d0912-db3a-4ef2-bc84-bace0e53b00f",
-    "timestamp": 1619478597466,
-    "f": "46ae976cfce20def44f93dfd4a6f15df2e566809000bda3c03961ecb45ab3d4e2acc122b91e552209372cc527e64f7"
-  }
+    "f": "462b2175be068ecc445a869f19fbff1f0a2962b92f405c0eec21a43909c0c17bccf0e6aa9cf7fb77b31bf208a8"
+  },
+  "requestId": "BB294B86-5C4A-433C-86A9-B7E54742542E"
 }
 ```
+
+こちらも`requestId`を二つ指定できるようになりました。
 
 ### レスポンス
 
@@ -289,10 +344,10 @@ Bearer には Splatoon Token を指定する必要があります。
 {
   "status": 0,
   "result": {
-    "expiresIn": 7200,
-    "accessToken": "eyJ0eXAiOiJKV1QiLCJqa3UiOiJodHRwczovL2FwaS1scDEuem5jLnNydi5uaW50ZW5kby5uZXQvdjEvV2ViU2VydmljZS9DZXJ0aWZpY2F0ZS9MaXN0IiwiYWxnIjoiUlMyNTYiLCJraWQiOiJFT3FCRV83dUxpVEFaUFJCc0hfYXpqazJ2bU0ifQ.eyJ0eXAiOiJpZF90b2tlbiIsImlhdCI6MTYxOTQ3ODU5OCwiZXhwIjoxNjE5NDg1Nzk4LCJhdWQiOiI1dm8yaTJrbXp4NnBzMWwxdmpzamduanM5OXltemN3MCIsImlzcyI6ImFwaS1scDEuem5jLnNydi5uaW50ZW5kby5uZXQiLCJtZW1iZXJzaGlwIjp7ImFjdGl2ZSI6dHJ1ZX0sImxpbmtzIjp7Im5ldHdvcmtTZXJ2aWNlQWNjb3VudCI6eyJpZCI6IjNmODljMzc5MWM0M2VhNTcifX0sInN1YiI6NDczNzM2MDgzMTM4MTUwNCwianRpIjoiMzEyYjAzYWEtYzliNy00YzBmLTg3YzktNzhhNTU3NzAwMmI4In0.U-EIVuza_6L6e7hZDyzvgdYrMnl5fr5DF0iDdVPCk9-MMibE2RtLYomTiCqVSPSMVV8lJqdxviZiOrilJEPn-kWr1Nk9ThAlh-pFngzwxKu8AJxkiTnYnuTOOV8GWrV3ceU6s3eGW-SNQiZPvkb-MXTc4RQln1wxtdL2nkQ6Pgp8Azar33FR-vjI7Zrbht6oGBc7t5eG7YXXaw02DAbsVwt7pb3etkfJUkZ37-_RZz1TLliUVfrocor3TuA9mV141P3r0Wk-pEiaTErJSH14jKyiTdE3iwYFgERNXLn9mgFHDjstv-TtkaoIYXbFLXx6j6iIbLrZGDDyrne9gA4m9g"
+    "accessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImI3ZXhudVJhTG05SlpaRWxHMEl5RExnMGk1MCIsImprdSI6Imh0dHBzOi8vYXBpLWxwMS56bmMuc3J2Lm5pbnRlbmRvLm5ldC92MS9XZWJTZXJ2aWNlL0NlcnRpZmljYXRlL0xpc3QifQ.eyJpc0NoaWxkUmVzdHJpY3RlZCI6ZmFsc2UsImF1ZCI6IjV2bzJpMmtteng2cHMxbDF2anNqZ25qczk5eW16Y3cwIiwiZXhwIjoxNjQ4Njk2MjkxLCJpYXQiOjE2NDg2ODkwOTEsImlzcyI6ImFwaS1scDEuem5jLnNydi5uaW50ZW5kby5uZXQiLCJqdGkiOiI1YzUyMzA0Yy1kYjYyLTRlN2UtYjk2NS00MGE0OWJjNDNiNDEiLCJzdWIiOjY0NDU0NTcxNjk5NzMyNDgsImxpbmtzIjp7Im5ldHdvcmtTZXJ2aWNlQWNjb3VudCI6eyJpZCI6IjkxZDE2MGFhODRlODhkYTYifX0sInR5cCI6ImlkX3Rva2VuIiwibWVtYmVyc2hpcCI6eyJhY3RpdmUiOnRydWV9fQ.Ba-ZzlxhReetMFpB7lHFJ_a4OW4C1CohLV3JSWjoD2V5Tj4Sl5mcPt7mSHYDkmIX_K2hHwrJNoCWxZivpamUq_rkPf8NXAwcOM0OtaqHfvVO_6knuiJ7A2N0z55T3C1h6ww2bNiwKgZ0eNcyys2O8WtKn0aNzBZOi8UiVfW2EwiN7su7IcZJrOh0f8e-IB3Yo6PKzucq1O0vEgyBAW4R2RgAstSQuCZf1gpxCmeO3IUDs4cmgQ8fawqq1QtHlg7soXEryB7FXk1xO6aUNoIss-zGJWcvINNwpf7XKtgnhaokvLT9bIqRIjWisa_9Lszb6tXkr4N_Nu7TyqF7Nij8sQ",
+    "expiresIn": 7200
   },
-  "correlationId": "00e40134-b137d243"
+  "correlationId": "BB294B86-5C4A-433C-86A9-B7E54742542E-119883ef"
 }
 ```
 
