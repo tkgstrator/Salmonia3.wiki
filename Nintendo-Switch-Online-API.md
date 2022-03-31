@@ -406,4 +406,12 @@ Forbidden
 |   Method   |                             POST                              |
 |    URL     | https://api-lp1.znc.srv.nintendo.net/v3/Friend/List |
 
-必要なのは`Authorization Bearer`のみ。SplatoonTokenで見る感じなので有効期限は多分一時間。
+必要なのは`Authorization Bearer`のみ。SplatoonTokenで見る感じなので有効期限は多分7200秒。
+
+```json
+{
+    "status": 9404,
+    "errorMessage": "Token expired.",
+    "correlationId": "A6AAFDA0-E23B-45EA-83B7-1211ECA1404E-168c6990"
+}
+```
